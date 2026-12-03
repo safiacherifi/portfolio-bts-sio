@@ -20,3 +20,9 @@ Je m’intéresse à [question de veille]. Pour progresser, je compte [prochaine
 ####Me retrouver
 Portfolio en ligne — [adresse de la page publiée].
 LinkedIn — www.linkedin.com/in/safia-cherifi
+
+## Trames des dossiers BTS SIO
+
+- **S1** · [Identité professionnelle](s1/identite/README.md), [organisation des apprentissages](s1/organisation/README.md), [veille](s1/veille/README.md) et [portfolio](s1/portfolio/README.md).
+- **S2** · [Étude méthodologique de projet](s2/projet/README.md).
+- **Trace d’atelier** · [Essai gaming](preuves/essai-gaming.md), conservé séparément des pièces S1 et du portfolio présenté.
